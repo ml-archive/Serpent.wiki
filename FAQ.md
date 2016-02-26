@@ -9,8 +9,7 @@ So how fast is Serializable? Why should I use Serializable instead of one of the
 ##The Data
 We need something big to test. Parsing a small 10-line JSON object doesn't help illustrate performance. So let's see how it does with an object like this: 
 
-~~~json
-
+~~~
 {
 	"id": "56cf043e934a463a49375405"
 	"index" : 0,
@@ -42,7 +41,7 @@ A good mix of types, there are `Int`, `String`, `Enum`, `NSURL`, and nested Obje
 
 Let's also test 10,000 of a smaller object as well, to see how that impacts performance:
 
-~~~json
+~~~
 {
 	"id": "56cf0c0c4d93367b1d9282b3",
 	"name": "Catherine"
