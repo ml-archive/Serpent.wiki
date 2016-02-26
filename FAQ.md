@@ -13,7 +13,7 @@ We need something big to test. Parsing a small 10-line JSON object doesn't help 
 
 {
 	"id": "56cf043e934a463a49375405"
-	"index": 0,
+	"index" : 0,
 	"guid": "8dfb0059-93fc-4369-83a8-60cbad659d5f",
 	"isActive": true,
 	"balance": "$3,976.78",
