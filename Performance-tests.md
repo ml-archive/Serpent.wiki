@@ -233,4 +233,4 @@ Auto-generated code from Model Boiler|✔️|❌|❌|❌|❌
 
 
 ##TL:DR
-Serializable is the fastest and most feature rich JSON encoder and decoder available. But don't take our word for it, try it out and see for yourself!
+Serializable is the fastest and most feature rich JSON encoder and decoder available. But don't take our word for it, try it out and see for yourself! And don't forget, we have the [![ModelBoiler](http://i.imgur.com/V5UzMVk.png)](https://github.com/nodes-ios/ModelBoiler) [Model Boiler](https://github.com/nodes-ios/ModelBoiler), which saves loads of time and makes your life much easier. 
