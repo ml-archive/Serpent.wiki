@@ -224,7 +224,7 @@ So you've seen the performance tests, but what about features?
 Parses primitive types|✔️|✔️|✔️|✔️|✔️
 Parses nested objects|✔️|✔️|✔️|✔️|✔️
 Parses Enum types|✔️|❌|✔️|✔️|✔️
-Parses other types (e.g. NSURL)|✔️|❌|✔️|❌|❌
+Parses other types (e.g. NSURL, UIColor)|✔️|❌|✔️|❌|❌
 Easy protocol conformance syntax with custom operator|✔️|❌|✔️|✔️|❌
 Flexible mapping function without complicated generics syntax or casting|✔️|✔️|❌|❌|❌
 Decodes without needing to handle errors|✔️|❌|✔️|✔️|❌
